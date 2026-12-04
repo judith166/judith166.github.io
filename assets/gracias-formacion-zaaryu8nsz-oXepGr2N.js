@@ -1,4 +1,4 @@
-import{c as x,j as e,I as t,E as d,L as l,m as p}from"./ElementoLuz-DGc21Ck2.js";/**
+import{c as x,j as e,I as t,E as d,L as l,m as p}from"./ElementoLuz-Cofi-7rt.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.
