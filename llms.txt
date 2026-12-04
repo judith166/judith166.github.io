@@ -1,0 +1,37 @@
+# Almas de Sanación
+
+> Almas de Sanación es la comunidad de sanación de Noemí Alcázar: un proyecto de servicio para la humanidad, guiado por los Seres de Luz, los Médicos del Cielo y los Ángeles de Sanación. Ofrece una sanación colectiva a distancia todos los miércoles a las 22h (hora de España) y un evento mensual presencial en Barcelona que también se emite en directo por YouTube. Funciona con donativo consciente: es voluntario y nadie que solicita sanación se queda fuera.
+
+Datos clave:
+
+- Sanación a distancia: todos los miércoles a las 22h (España). Inscripciones hasta las 21:59h del miércoles; a partir de las 22h quedan para la semana siguiente. Hay que inscribirse cada semana porque los datos se borran ese miércoles a las 22h.
+- Se puede apuntar también a otra persona (siempre con su consentimiento) o a una mascota.
+- Evento mensual: Recinto Martí-Codolar, Av. del Cardenal Vidal i Barraquer, 15, 08035 Barcelona, y en directo por YouTube. Calendario: domingos 20 de diciembre de 2026; 17 de enero, 21 de febrero, 14 de marzo, 11 de abril, 16 de mayo, 13 de junio, 19 de septiembre, 17 de octubre y 19 de diciembre de 2027, siempre a las 11h.
+- No hace falta creer en nada: solo estar dispuesta a sanar.
+- Idioma de la web: español. Contacto: info@almasdesanacion.com
+
+## Páginas
+
+- [Inicio](https://almasdesanacion.com/): qué es Almas de Sanación, su misión, la fundadora Noemí Alcázar, los dos servicios (semanal y mensual) y testimonios.
+- [Sanación a distancia](https://almasdesanacion.com/inscripcion.html): horarios por país, formulario de inscripción semanal, pasos y preguntas frecuentes.
+- [Evento mensual](https://almasdesanacion.com/eventos.html): fecha del próximo encuentro, cómo llegar al Recinto Martí-Codolar, qué se vive en el evento y formulario de inscripción.
+- [Canal de YouTube](https://almasdesanacion.com/youtube.html): canalizaciones, meditaciones guiadas y eventos anteriores en directo.
+- [Formación 2027](https://almasdesanacion.com/formacion.html): formación de 6 meses (enero a junio de 2027, por Zoom) para convertirse en sanador del equipo; fechas, temario y reserva de plaza con pago online.
+- [Donativo consciente](https://almasdesanacion.com/donativos.html): qué es el donativo, cómo aportar (tarjeta, PayPal o transferencia) y formas no económicas de colaborar.
+
+## Formularios de inscripción
+
+- [Inscripción a la sanación a distancia (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSck29F0v4Q5aZjQ-B0HFDIHSvHdLQxfx4ZV7j-T0wtyqhthmA/viewform): para la sanación del próximo miércoles.
+- [Inscripción al evento mensual (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSfLpE-H7FXv59r258B9gF0WiuI0Q0FdmX92ibRGL5X6-D19aA/viewform): plaza presencial o seguimiento por YouTube.
+
+## Redes y contacto
+
+- [YouTube](http://www.youtube.com/@almasdesanacion)
+- [Instagram](https://www.instagram.com/almasdesanacion)
+- [Grupo de Facebook](https://www.facebook.com/groups/751651852836801/)
+- [Telegram](https://t.me/almasdesanacion)
+- Correo: info@almasdesanacion.com
+
+## Optional
+
+- [Contenido completo de la web en texto](https://almasdesanacion.com/llms-full.txt): todos los textos de las seis páginas en un solo archivo.
