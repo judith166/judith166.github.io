@@ -1,4 +1,4 @@
-import{c}from"./ElementoLuz-B_3faaGu.js";/**
+import{c}from"./ElementoLuz-IVmcd_2M.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.
