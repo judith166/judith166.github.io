@@ -1,4 +1,4 @@
-import{c as j,j as e,I as a,E as r,d as l,L as o,S as g,P as c,m as f}from"./ElementoLuz-BznidFpr.js";import{P as N,a as n,B as t,C as x,I as v,b as y}from"./ui-DH5msLSI.js";import{V as k}from"./VideoFormulario-Zv67rbMK.js";import{S as w,a as q}from"./sparkles-DedKILyC.js";/**
+import{c as j,j as e,I as a,E as r,d as l,L as o,S as g,P as c,m as f}from"./ElementoLuz-Bum0sqQH.js";import{P as N,a as n,B as t,C as x,I as v,b as y}from"./ui-D-uLgmAg.js";import{V as k}from"./VideoFormulario-DEkttY9A.js";import{S as w,a as q}from"./sparkles-WMWe5Uqx.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.
