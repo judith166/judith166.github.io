@@ -1,4 +1,4 @@
-import{c as x,r as l,j as c,P as p}from"./ElementoLuz-CCtG6pjj.js";/**
+import{c as x,r as l,j as c,P as p}from"./ElementoLuz-DIvCpcgl.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.
