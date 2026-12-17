@@ -9,11 +9,11 @@ Cada mes nos reunimos en un espacio sagrado para elevar nuestra vibración, sana
 
 Es una oportunidad única para sumergirte en un espacio de energía sanadora, rodeada de almas afines, a través de canalización, meditación y sanación grupal guiadas por Noemí Alcázar.
 
-Inscribirme al eventoCómo llegar al recinto →
+Inscribirme al evento
 
 Próximo evento
 
-20 de diciembre · 11h
+Fecha por determinar
 
 Inscribirme al evento
 
@@ -23,7 +23,7 @@ Canalización y sanación colectiva en directo
 
 Lugar de encuentro
 
-Recinto Martí-Codolar, Barcelona
+Por determinar
 
 Elige tu modalidad
 
@@ -43,20 +43,9 @@ Si no puedes venir de manera presencial, vive el evento en directo desde donde e
 Último encuentro
 
 Lugar de encuentro presencial
+Por determinar
 
-Dirección
-
-Av. del Cardenal Vidal i Barraquer, 15, Horta-Guinardó, 08035 Barcelona — dentro del Recinto Martí-Codolar.
-
-Cómo llegar en transporte público
-
-- Metro: L5 parada Vall d'Hebron (línea azul) o L3 parada Montbau (línea verde).
-
-- Autobuses: V25, 112, 185 y 19.
-
-Se puede aparcar fácilmente en las inmediaciones.
-
-[Abrir en Google Maps](https://www.google.com/maps/search/?api=1&query=Av.+del+Cardenal+Vidal+i+Barraquer+15+Barcelona)
+Lo publicaremos aquí en cuanto esté confirmado. Mientras tanto, puedes seguir los encuentros en directo por nuestro canal de YouTube.
 
 ## ¿Qué se vive en estos encuentros de sanación?
 
@@ -80,9 +69,9 @@ Tu generosidad nos permite seguir ofreciendo este espacio de sanación y conexi�
 
 Compartir tu experiencia puede inspirar, sanar y guiar a quienes lo necesitan.
 
-## Inscripción al evento del 20 de diciembre
+## Inscripción al próximo evento
 
-Domingo 20 de diciembre a las 11h, en el Recinto Martí-Codolar, Barcelona.
+Fecha y lugar por determinar.
 
 ¿No se ve bien el formulario o aparece un error? [Ábrelo aquí](https://docs.google.com/forms/d/e/1FAIpQLSfLpE-H7FXv59r258B9gF0WiuI0Q0FdmX92ibRGL5X6-D19aA/viewform)
 

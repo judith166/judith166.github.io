@@ -12,12 +12,12 @@ Sanación a distancia para quien la solicita, desde donde estés. Inscripciones 
 
 [Apuntarme a la próxima sanación](https://almasdesanacion.com/inscripcion.html)
 
-20 de diciembre · 11h · Barcelona
+Fecha y lugar por determinar
 
 ## Evento mensual
 
 Canalización y sanación colectiva.
-Presencial en Barcelona (España) o en directo a través de nuestro canal de YouTube.
+Presencial o en directo a través de nuestro canal de YouTube.
 
 [Inscribirme al evento](https://almasdesanacion.com/eventos.html#inscripcion)[Más información](https://almasdesanacion.com/eventos.html)
 
@@ -116,11 +116,11 @@ Y éste nos ayuda a crear un infinito de bendiciones en la ley de dar y recibir 
 
 ## Evento mensual
 
-20 de diciembre · 11h
+Fecha por determinar
 
 Cada mes nos reunimos en un espacio sagrado para elevar nuestra vibración, sanar en comunidad y recibir mensajes de amor y sabiduría de los Seres de Luz. Canalización, meditación y sanación en directo, en persona o a distancia por YouTube.
 
-[Inscribirme al evento](https://almasdesanacion.com/eventos.html#inscripcion)[Cómo llegar al recinto](https://almasdesanacion.com/eventos.html#ubicacion)
+[Inscribirme al evento](https://almasdesanacion.com/eventos.html#inscripcion)
 
 ## Testimonios
 
