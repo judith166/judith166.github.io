@@ -9,13 +9,13 @@ Cada mes nos reunimos en un espacio sagrado para elevar nuestra vibración, sana
 
 Es una oportunidad única para sumergirte en un espacio de energía sanadora, rodeada de almas afines, a través de canalización, meditación y sanación grupal guiadas por Noemí Alcázar.
 
-Inscribirme al evento
+Inscripciones próximamente
 
 Próximo evento
 
 Fecha por determinar
 
-Inscribirme al evento
+Inscripciones próximamente
 
 Con Noemí Alcázar y equipo
 
@@ -73,17 +73,12 @@ Compartir tu experiencia puede inspirar, sanar y guiar a quienes lo necesitan.
 
 Fecha y lugar por determinar.
 
-¿No se ve bien el formulario o aparece un error? [Ábrelo aquí](https://docs.google.com/forms/d/e/1FAIpQLSfLpE-H7FXv59r258B9gF0WiuI0Q0FdmX92ibRGL5X6-D19aA/viewform)
-
-Al enviar el formulario aceptas que usemos estos datos solo para este fin. Los borramos en el plazo indicado y no los compartimos con nadie. Más información en nuestra [política de privacidad](https://almasdesanacion.com/privacidad.html).
-
-Tus datos son solo para gestionar tu plaza
-No almacenamos tus datos. Se borran el mismo día del evento, cuando ya no son necesarios, y no los usamos para nada más.
-
-Míralo antes de rellenar el formulario: en un minuto lo ves paso a paso.
+Las inscripciones están cerradas por ahora
+Se abrirán en cuanto tengamos la fecha y el lugar del próximo evento. Mientras tanto, puedes seguir los encuentros en directo por nuestro canal de YouTube.
+[Ver el canal de YouTube](https://almasdesanacion.com/youtube.html)
 
 Te esperamos con el corazón abierto.
 
 ## ¿Quieres asistir al próximo evento?
 
-Inscribirme al evento
+Inscripciones próximamente

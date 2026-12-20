@@ -19,7 +19,7 @@ Fecha y lugar por determinar
 Canalización y sanación colectiva.
 Presencial o en directo a través de nuestro canal de YouTube.
 
-[Inscribirme al evento](https://almasdesanacion.com/eventos.html#inscripcion)[Más información](https://almasdesanacion.com/eventos.html)
+Inscripciones próximamente[Más información](https://almasdesanacion.com/eventos.html)
 
 ## Nuestra misión
 
@@ -105,7 +105,7 @@ Una vez al mes nos reunimos de manera presencial en Barcelona, y lo transmitimos
 
 - ✦Si no puedes asistir en directo al evento mensual, podrás verlo en diferido a través de nuestro canal de YouTube. Durante las primeras 24h posteriores al evento, la sanación sigue disponible.
 
-[Inscribirme al evento](https://almasdesanacion.com/eventos.html#inscripcion)
+Inscripciones próximamente
 
 ## ¿Qué es el donativo consciente?
 
@@ -120,7 +120,7 @@ Fecha por determinar
 
 Cada mes nos reunimos en un espacio sagrado para elevar nuestra vibración, sanar en comunidad y recibir mensajes de amor y sabiduría de los Seres de Luz. Canalización, meditación y sanación en directo, en persona o a distancia por YouTube.
 
-[Inscribirme al evento](https://almasdesanacion.com/eventos.html#inscripcion)
+Inscripciones próximamente
 
 ## Testimonios
 

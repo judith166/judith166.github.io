@@ -85,4 +85,4 @@ No. Cada persona aporta lo que puede y siente, y es lo perfecto.
 
 El donativo nos sirve para continuar y expandir la misión de Almas de Sanación. Gracias a él, esta misión es posible.
 
-[Apuntarme a la sanación a distancia](https://almasdesanacion.com/inscripcion.html)[Apuntarme al evento mensual](https://almasdesanacion.com/eventos.html#inscripcion)
+[Apuntarme a la sanación a distancia](https://almasdesanacion.com/inscripcion.html)Evento mensual: inscripciones próximamente
